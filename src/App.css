@@ -6,7 +6,11 @@ box-sizing: border-box;
 
 body {
 margin: 0;
+<<<<<<< HEAD
 background: linear-gradient(180deg, #363636, #000000);
+=======
+background: linear-gradient(180deg, #fffeff, #818181);
+>>>>>>> de1cc478b3416eea5ec58f16cd91f8b5646eaa68
 font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
@@ -25,9 +29,12 @@ border: none;
 border-radius: 30px;
 text-align: center;
 }
+<<<<<<< HEAD
 .contenedor{
 background: linear-gradient(180deg, #fffeff, #818181);
 }
+=======
+>>>>>>> de1cc478b3416eea5ec58f16cd91f8b5646eaa68
 
 header h1 {
 color: #ffffff;

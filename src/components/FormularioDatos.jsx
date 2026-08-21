@@ -55,7 +55,11 @@ function FormularioDatos({ datos, setDatos, siguiente }) {
 
         <div className="grupo">
           <label>CORREO</label>
+<<<<<<< HEAD
           <input type="email" placeholder="ejemplo@dominio.com" value=
+=======
+          <input type="email" placeholder="correo@sena.edu.co" value=
+>>>>>>> de1cc478b3416eea5ec58f16cd91f8b5646eaa68
           {datos.correo || ""} onChange={(e) => actualizar("correo", e.target.value)} required />
         </div>
 

@@ -13,7 +13,11 @@ function FormularioAcademico({ datos, setDatos, siguiente, anterior }) {
 
   const agregarCurso = () => {
     if (!nuevoCurso.trim()) {
+<<<<<<< HEAD
       alert("El Nombre No Puede Estar Vacío");
+=======
+      alert("Nombre del Curso No Puede Estar Vacío");
+>>>>>>> de1cc478b3416eea5ec58f16cd91f8b5646eaa68
       return;
     }
 
@@ -35,7 +39,11 @@ function FormularioAcademico({ datos, setDatos, siguiente, anterior }) {
   const continuar = (e) => {
     e.preventDefault();
 
+<<<<<<< HEAD
     alert("Información Académica Guardada");
+=======
+    alert("Información académica guardada");
+>>>>>>> de1cc478b3416eea5ec58f16cd91f8b5646eaa68
 
     if (siguiente) {
       siguiente();
